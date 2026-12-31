@@ -6,6 +6,12 @@
 
 ![Spend cube dashboard](spend_cube_dashboard.png)
 
+
+## Interactive Dashboard
+
+View the live interactive version (Plotly charts):  
+[**Open Pharma Portfolio Dashboard**](https://alaa-abdul-fattah.github.io/KSA-pharmacy-spend-cube/)
+
 ## Business question
 
 A pharmacy and skincare catalog is managed as one undifferentiated list. Which items need supply protection, which need better forecasting, and which should take less buyer time?
