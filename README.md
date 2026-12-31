@@ -4,7 +4,7 @@
 
 > Portfolio project on a **synthetic practice dataset**. It contains no real company, supplier or patient data.
 
-![Spend cube dashboard](images/spend_cube_dashboard.png)
+![Spend cube dashboard](spend_cube_dashboard.png)
 
 ## Business question
 
